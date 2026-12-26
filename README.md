@@ -33,16 +33,7 @@
 
 ---
 
-{p align="center"}
-{img src="./banner.jpg" width="760" alt="Red Alert Project X Banner" /}
-{/p}
-{p align="center"}
-{img src="./berlin-storm.jpg" width="245" alt="Dynamic Weather & Storm" /}
-  
-{img src="./catalogue-air.jpg" width="245" alt="3D Air Force Units" /}
-  
-{img src="./catalogue-naval.jpg" width="245" alt="3D Naval Fleet" /}
-{/p}
+<p align="center"> <img src="./banner.jpg" width="760" alt="Red Alert Project X Banner" /> </p> <p align="center"> <img src="./berlin-storm.jpg" width="245" alt="Dynamic Weather & Storm" />    <img src="./catalogue-air.jpg" width="245" alt="3D Air Force Units" />    <img src="./catalogue-naval.jpg" width="245" alt="3D Naval Fleet" /> </p>
 
 ---
 
