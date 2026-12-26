@@ -29,6 +29,23 @@
 
 ---
 
+🎮 Screenshots & Showcase / Hình ảnh thực tế
+
+---
+
+{p align="center"}
+{img src="./banner.jpg" width="760" alt="Red Alert Project X Banner" /}
+{/p}
+{p align="center"}
+{img src="./berlin-storm.jpg" width="245" alt="Dynamic Weather & Storm" /}
+  
+{img src="./catalogue-air.jpg" width="245" alt="3D Air Force Units" /}
+  
+{img src="./catalogue-naval.jpg" width="245" alt="3D Naval Fleet" /}
+{/p}
+
+---
+
 ✨ Key Highlights / Điểm nổi bật
 
 ---
@@ -56,6 +73,7 @@
 3. Build & Play / Cài đặt và trải nghiệm: Follow the on-screen menu to install dependencies, compile the game automatically, and launch via your desktop shortcut. (Làm theo hướng dẫn trên màn hình để cài gói phụ thuộc, biên dịch tự động và mở game bằng lối tắt ngoài màn hình.)
    
 <div align="center">
+   
 <a href="https://github.com/dinoking-iot/Red-Alert-Project-X/releases/latest">
 <img src="https://img.shields.io/badge/DOWNLOAD_LATEST_RELEASE-GitHub_Releases-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Download Latest Release" />
 </a>
