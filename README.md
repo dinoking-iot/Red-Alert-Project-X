@@ -1,9 +1,10 @@
-🚨 RED ALERT: PROJECT X — THE LEGEND REBORN IN HD!
+# 🚨 RED ALERT: PROJECT X — THE LEGEND REBORN IN HD! / RED ALERT: PROJECT X — HUYỀN THOẠI BÁO ĐỘNG ĐỎ TÁI XUẤT PHIÊN BẢN HD! 
 
-RED ALERT: PROJECT X — HUYỀN THOẠI BÁO ĐỘNG ĐỎ TÁI XUẤT PHIÊN BẢN HD! 
+> Remember the golden days of classic base-building, harvesting ore, and unleashing superweapons? Red Alert: Project X (RAPX) brings back the fast-paced, addictive RTS soul you love—completely rebuilt with modern HD 3D graphics on the OpenRA engine!
 
-Remember the golden days of classic base-building, harvesting ore, and unleashing superweapons? Red Alert: Project X (RAPX) brings back the fast-paced, addictive RTS soul you love—completely rebuilt with modern HD 3D graphics on the OpenRA engine!
-Bạn còn nhớ những ngày tháng huy hoàng xây căn cứ, khai thác vàng và kích hoạt siêu vũ khí? Red Alert: Project X (RAPX) mang linh hồn dòng game chiến thuật thời gian thực (RTS) kinh điển quay trở lại—được tái thiết toàn diện với đồ họa 3D HD sắc nét trên nền tảng OpenRA!
+> Bạn còn nhớ những ngày tháng huy hoàng xây căn cứ, khai thác vàng và kích hoạt siêu vũ khí? Red Alert: Project X (RAPX) mang linh hồn dòng game chiến thuật thời gian thực (RTS) kinh điển quay trở lại—được tái thiết toàn diện với đồ họa 3D HD sắc nét trên nền tảng OpenRA!
+
+---
 
 🌍 TWO SUPERPOWERS. SIXTEEN NATIONS. ONE BATTLEFIELD.
 HAI SIÊU CƯỜNG. MƯỜI SÁU QUỐC GIA. MỘT CHIẾN TRƯỜNG.
@@ -21,10 +22,14 @@ Chọn phe phái của bạn giữa The Union (Mỹ, Anh, Pháp, Đức, Nhật,
 💯 100% FREE & OFFLINE-READY: No original game files required. Play against brutal AI or multiplayer across 80+ maps by installing the .NET 6 SDK and building from the repository.
 MIỄN PHÍ 100% & HỖ TRỢ OFFLINE: Không cần file game gốc. Đấu với AI thông minh hoặc chơi mạng trên hơn 80 bản đồ chỉ với .NET 6 SDK và mã nguồn dự án.
 
+---
+
 👉 Download & Play / Tải và trải nghiệm
 ngay: https://github.com/heshamhabib/rapx
 
 If you find the installation process difficult, please follow the instructions below; we have written a script to make the installation easier for you on Linux. Nếu bạn thấy quá trình cài đặt khó khăn, vui lòng làm theo các hướng dẫn dưới đây; chúng tôi đã soạn sẵn một tập lệnh (script) để giúp việc cài đặt trên Linux trở nên dễ dàng hơn đối với bạn.
+
+---
 
 👉Download  
 https://github.com/dinoking-iot/Red-Alert-Project-X/releases/tag/Rapxhd
