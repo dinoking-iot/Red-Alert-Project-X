@@ -60,3 +60,14 @@
 <img src="https://img.shields.io/badge/DOWNLOAD_LATEST_RELEASE-GitHub_Releases-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Download Latest Release" />
 </a>
 </div>
+
+
+🤝 Community & Feedback / Cộng đồng & Phản hồi
+
+• Developer / Tác giả: dinoking
+
+• Upstream Engine / Mã nguồn game gốc: heshamhabib/rapx
+
+• Issue Reports / Báo cáo sự cố: Share build or launch logs on GitHub Issues or with the community at facebook.com. (Gửi tệp nhật ký lỗi cài đặt tại mục GitHub Issues hoặc nhóm hỗ trợ trên Facebook.)
+
+If you find this project helpful, please click Star at the top to support future updates! / Nếu thấy dự án hữu ích, hãy nhấn Star ở góc trên để ủng hộ các bản cập nhật tiếp theo!
