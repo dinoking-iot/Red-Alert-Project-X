@@ -3,6 +3,7 @@
 <p>
 <img src="https://img.shields.io/badge/Platform-Linux_Desktop-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Platform" />
 <img src="https://img.shields.io/badge/Engine-OpenRA_HD_3D-D32F2F?style=for-the-badge&logo=gamepad&logoColor=white" alt="Engine" />
+ <img src="https://img.shields.io/github/v/release/dinoking-iot/red-alert-project-x?style=for-the-badge&label=Version&color=blue&display_name=release" alt="Version" />  
 <img src="https://img.shields.io/badge/Factions-16_Nations_%7C_2_Powers-1793D1?style=for-the-badge" alt="Factions" />
 <img src="https://img.shields.io/badge/Maps-80%2B_Battlefields-4EAA25?style=for-the-badge" alt="Maps" />
 <img src="https://img.shields.io/badge/Cost-100%25_Free_%26_Offline-orange?style=for-the-badge" alt="Cost" />
@@ -62,7 +63,9 @@
 `chmod +x rapx-manager.sh && ./rapx-manager.sh`
 
 3. Build & Play / Cài đặt và trải nghiệm: Follow the on-screen menu to install dependencies, compile the game automatically, and launch via your desktop shortcut. (Làm theo hướng dẫn trên màn hình để cài gói phụ thuộc, biên dịch tự động và mở game bằng lối tắt ngoài màn hình.)
-   
+
+---
+
 <div align="center">
    
 <a href="https://github.com/dinoking-iot/Red-Alert-Project-X/releases/latest">
@@ -70,6 +73,7 @@
 </a>
 </div>
 
+---
 
 🤝 Community & Feedback / Cộng đồng & Phản hồi
 
